@@ -25,3 +25,25 @@ This project demonstrates clean UI design, mobile responsiveness, and clear call
 ---
 
 ## 📁 Project Structure
+northside-fitness-site/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── assets/
+
+🎯 Purpose of This Project
+
+This project was built as part of my freelance web development portfolio to showcase my ability to:
+
+Build client-ready business websites
+
+Create responsive layouts
+
+Structure clean, maintainable code
+
+📬 Contact
+
+If you’re looking for a modern business website or landing page, feel free to reach out.
+
+GitHub: https://github.com/rm261124
