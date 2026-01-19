@@ -3,7 +3,7 @@
 A modern, responsive business website designed for a local fitness gym.  
 This project demonstrates clean UI design, mobile responsiveness, and clear call-to-action sections suitable for real-world clients.
 
-🔗 **Live Demo:** northside-fitness-demo.netlify.app
+🔗 **Live Demo:** https://northside-fitness-demo.netlify.app
 
 ---
 
