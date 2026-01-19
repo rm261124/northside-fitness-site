@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northside Fitness | Modern Gym Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Northside<span>Fitness</span></a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn btn-small" href="#contact">Book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="badge">Edmonton • Coaching • Community</p>
+        <h1>Train smarter. Feel stronger. Live better.</h1>
+        <p class="subtext">
+          Northside Fitness helps busy people get results with coaching, community, and flexible plans.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Book a Free Session</a>
+          <a class="btn btn-ghost" href="#pricing">View Plans</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <p class="stat-number">1,500+</p>
+            <p class="stat-label">Members trained</p>
+          </div>
+          <div class="stat">
+            <p class="stat-number">4.9★</p>
+            <p class="stat-label">Average rating</p>
+          </div>
+          <div class="stat">
+            <p class="stat-number">7 days</p>
+            <p class="stat-label">Free trial</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Free Session</h3>
+        <p>Get a quick plan made for your goals.</p>
+        <ul class="checklist">
+          <li>✅ Fitness assessment</li>
+          <li>✅ Goal-based plan</li>
+          <li>✅ Gym tour</li>
+        </ul>
+        <a class="btn btn-full" href="#contact">Claim Your Spot</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Services built for real life</h2>
+        <p>Everything you need to stay consistent—without overcomplicating it.</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <h3>Strength Training</h3>
+          <p>Progressive programs for beginners to advanced lifters.</p>
+        </article>
+        <article class="card">
+          <h3>Personal Coaching</h3>
+          <p>1:1 support, habit tracking, and weekly check-ins.</p>
+        </article>
+        <article class="card">
+          <h3>Group Classes</h3>
+          <p>High-energy sessions that keep you accountable.</p>
+        </article>
+        <article class="card">
+          <h3>Nutrition Guidance</h3>
+          <p>Simple meal strategies you can actually follow.</p>
+        </article>
+        <article class="card">
+          <h3>Open Gym Access</h3>
+          <p>Train anytime with modern equipment and space.</p>
+        </article>
+        <article class="card">
+          <h3>Recovery Zone</h3>
+          <p>Stretching, mobility, and recovery tools included.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Simple pricing</h2>
+        <p>Start small. Upgrade anytime.</p>
+      </div>
+
+      <div class="grid pricing">
+        <article class="price-card">
+          <h3>Starter</h3>
+          <p class="price">$29<span>/mo</span></p>
+          <ul>
+            <li>Open gym access</li>
+            <li>1 class / week</li>
+            <li>Basic tracking</li>
+          </ul>
+          <a class="btn btn-ghost btn-full" href="#contact">Choose Starter</a>
+        </article>
+
+        <article class="price-card featured">
+          <p class="tag">Most Popular</p>
+          <h3>Plus</h3>
+          <p class="price">$59<span>/mo</span></p>
+          <ul>
+            <li>Unlimited classes</li>
+            <li>Open gym access</li>
+            <li>Monthly check-in</li>
+          </ul>
+          <a class="btn btn-full" href="#contact">Choose Plus</a>
+        </article>
+
+        <article class="price-card">
+          <h3>Pro</h3>
+          <p class="price">$99<span>/mo</span></p>
+          <ul>
+            <li>Personal coaching</li>
+            <li>Nutrition guidance</li>
+            <li>Weekly check-ins</li>
+          </ul>
+          <a class="btn btn-ghost btn-full" href="#contact">Choose Pro</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>What members say</h2>
+        <p>Real results from real people.</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <p class="quote">“Clean space and great trainers. I finally stayed consistent.”</p>
+          <p class="muted">— Alex M.</p>
+        </article>
+        <article class="card">
+          <p class="quote">“Best value in Edmonton. The community keeps me motivated.”</p>
+          <p class="muted">— Priya S.</p>
+        </article>
+        <article class="card">
+          <p class="quote">“Their coaching plan actually works. Lost 12 lbs in 2 months.”</p>
+          <p class="muted">— Daniel R.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section section-alt">
+    <div class="container about">
+      <div>
+        <h2>About Northside Fitness</h2>
+        <p>
+          We’re a modern gym built for busy people. Our coaches focus on sustainable progress:
+          strength, mobility, and habits you can keep long-term.
+        </p>
+        <p class="muted">
+          Open daily • Beginner friendly • No-pressure community
+        </p>
+      </div>
+
+      <div class="about-box">
+        <h3>Hours</h3>
+        <ul class="hours">
+          <li><span>Mon–Fri</span><span>6am – 10pm</span></li>
+          <li><span>Sat</span><span>8am – 8pm</span></li>
+          <li><span>Sun</span><span>9am – 6pm</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Book your free session</h2>
+        <p>Send your details and we’ll contact you within 24 hours.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="form" id="contactForm">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Goal
+            <select name="goal" required>
+              <option value="">Select one</option>
+              <option>Lose weight</option>
+              <option>Build muscle</option>
+              <option>Get stronger</option>
+              <option>Improve fitness</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell us your goal..." required></textarea>
+          </label>
+
+          <button class="btn btn-full" type="submit">Send</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <h3>Contact</h3>
+          <p><strong>Address:</strong> 123 Kingsway Ave, Edmonton</p>
+          <p><strong>Phone:</strong> (780) 555-0199</p>
+          <p><strong>Email:</strong> hello@northsidefitness.ca</p>
+
+          <div class="mini-card">
+            <h4>What happens next?</h4>
+            <ul>
+              <li>✅ We confirm your session time</li>
+              <li>✅ Quick assessment + plan</li>
+              <li>✅ Tour + recommendations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>© <span id="year"></span> Northside Fitness. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Book</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
